@@ -1,0 +1,58 @@
+header{
+    background-color:lightcyan;
+    p{
+    font-weight:bold;
+    font-size:40pt;
+    }
+}
+img{
+    height:200px;
+    width:300px;
+}
+#intro{
+    background-color:lightyellow;
+    p:nth-child(even){
+        color:darkblue;
+        font-size:16pt;
+        font-weight:bold;
+    }
+}
+
+#html{
+    background-color:lightgreen;
+    p:nth-child(even){
+        color:darkred;
+        font-size:16pt;
+        font-weight:bold;
+    }
+}
+
+#css{
+    background-color:lightpink;
+    p:nth-child(even){
+        color:darkgreen;
+        font-size:16pt;
+        font-weight:bold;
+    }
+}
+#links{
+    background-color:lightblue;
+}
+a:hover{
+    color:violet;
+}
+footer{
+    background-color:lightgray;
+    color:slategray;
+    font-style:italic;
+}
+p{
+    font-family:sans-serif;
+    color:black;
+    font-size:10pt;
+}
+.title{
+    font-size:20pt;
+    text-decoration:underline;
+    font-weight: bold;
+}
